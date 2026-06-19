@@ -9,6 +9,9 @@ desde un volumen montado en el contenedor.
 practica-nginx-docker/
 ├── src/
 │   └── index.html        # Página que sirve Nginx
+├── docs/
+│   ├── docker-ps.png     # Captura: contenedor en ejecución
+│   └── navegador.png     # Captura: página en el navegador
 ├── docker-compose.yml    # Definición del servicio
 └── README.md
 ```
